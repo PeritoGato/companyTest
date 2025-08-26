@@ -1,0 +1,8 @@
+"Report ID","Project Description","Start Date","End Date"
+<br />
+<b>Warning</b>:  Undefined variable $pdo in <b>C:\xampp\htdocs\budget_tracker\pages\reports\project_monitoring\project_monitoring_export.php</b> on line <b>15</b><br />
+<br />
+<b>Fatal error</b>:  Uncaught Error: Call to a member function prepare() on null in C:\xampp\htdocs\budget_tracker\pages\reports\project_monitoring\project_monitoring_export.php:15
+Stack trace:
+#0 {main}
+  thrown in <b>C:\xampp\htdocs\budget_tracker\pages\reports\project_monitoring\project_monitoring_export.php</b> on line <b>15</b><br />
